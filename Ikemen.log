@@ -1,0 +1,8 @@
+external/script/main.lua:1499: chars/AI Patches/Bubblun/bubblun (after AI Patch)/bubblun.def:
+bubblun (coolaipatch).cmd
+open bubblun (coolaipatch).cmd: The system cannot find the file specified.
+stack traceback:
+	[G]: in function 'game'
+	external/script/main.lua:1499: in function 'f_commandLine'
+	external/script/main.lua:1508: in main chunk
+	[G]: ?

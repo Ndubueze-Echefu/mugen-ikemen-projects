@@ -1,0 +1,120 @@
+;---------------------------------------------------------------------------
+; States that are always executed (use statedef -2)
+;---------------------------------------------------------------------------
+
+[Statedef -2]
+
+[State -2, Special/Hyper Finish!]
+type = Helper
+trigger1 = roundstate = 3
+trigger1 = numhelper(8000) = 0
+helpertype = normal
+ID = 8000
+stateno = 8000
+pos = 0,-20
+postype = back
+ownpal = 1
+size.shadowoffset = -12
+
+[State -2, Stop fall sound effect]
+type = StopSnd
+trigger1 = PrevStateNo = 1035
+trigger2 = PrevStateNo = 1023
+channel = 5
+
+[State -2, Make sure Mordecai is aligned on ground after tumble]
+type = PosSet
+trigger1 = PrevStateNo = [1020, 1030]
+y = 0
+
+[State -2, Ground hit sound from fall]
+type = PlaySnd
+trigger1 = EnemyNear, StateNo = 5100
+trigger1 = EnemyNear, PrevStateNo = 651
+trigger1 = EnemyNear, Time <= 1
+value = S5,10
+
+
+;===================VICTORY QUOTES CODING============================
+[State -2, Won against Rigby]
+type = VictoryQuote
+trigger1 = p2name = "Rigby1105" || p4name = "Rigby1105"
+value = 12
+
+[State -2, Won against Twilight Sparkle]
+type = VictoryQuote
+trigger1 = p2name = "Twilight Sparkle By HedgehogMac" || p4name = "Twilight Sparkle By HedgehogMac"
+trigger2 = p2name = "Twilight Sparkle" || p4name = "Twilight Sparkle"
+trigger3 = p2name = "Princess Twilight Sparkle" || p4name = "Princess Twilight Sparkle"
+trigger4 = p2name = "Twilight_Sparkle" || p4name = "Twilight_Sparkle"
+value = 13 + (random % 2)
+;=====================================================================
+
+;Damage Dampener ==================================================
+[State -2, Damage based on hits]
+type=varset
+trigger1= numenemy
+fvar(12)= enemynear,gethitvar(hitcount)
+ignorehitpause=1
+
+[State -2, Reset var when the opponent recovers]
+type=varset
+trigger1= numenemy
+trigger1= (enemynear,movetype!=H)
+trigger2= !numenemy
+fvar(12)=0
+
+[State -2, Dampener]
+type=varset
+trigger1=1
+fvar(10)= ifelse(fvar(12)<9,ifelse(fvar(12)=0, 1, ifelse(fvar(12)=1, .9, .86**fvar(12))),.25)
+ignorehitpause=1
+
+[State -2, Dampener itself]
+type=attackmulset
+trigger1= 1
+value= fvar(10)
+ignorehitpause=1
+;======================================================================
+
+[State -2, Remove Hyper Background]
+type = RemoveExplod
+trigger1 = stateno != 6000
+trigger1 = stateno != 6001
+trigger1 = stateno != 6002
+trigger1 = stateno != 6003
+trigger1 = numhelper(10000) = 0
+trigger1 = gethitvar(hittime) > 0
+id = 700
+ignorehitpause = 1
+
+[State -2, Aight, stop now...]
+type = StopSnd
+triggerall = PrevStateNo = 6002
+trigger1 = time = 132
+trigger2 = numhelper(8000) = 1
+trigger3 = gethitvar(hittime) > 0
+channel = 3
+persistent = 0
+
+[State -2, Record Scratch at the end]
+type = PlaySnd
+triggerall = PrevStateNo = 6002
+trigger1 = Animelem = 39
+trigger2 = numhelper(8000) = 1
+trigger3 = gethitvar(hittime) > 0
+value = S6002,0
+channel = 4
+persistent = 0
+
+;---------------------------------------------------------------------------
+; States that are executed when in self's state file (use statedef -3)
+;---------------------------------------------------------------------------
+
+[Statedef -3]
+
+[State -3, Bar Display only on Battle mode ⚔️]
+type = AssertSpecial
+trigger1 = roundstate != 2
+flag = nobardisplay
+ignorehitpause = 1

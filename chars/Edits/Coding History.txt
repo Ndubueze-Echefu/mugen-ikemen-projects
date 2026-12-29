@@ -1,0 +1,539 @@
+commit 36c6bb199bcbb6bed41df528c2d18a2b8e5d0bce
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Tue Dec 29 03:29:06 2026 -0600
+
+    12-29-2026 log
+    
+    haven't updated for quite a bit
+
+commit 70bf7c57fbfacb8ac600311289927a9617cf15cd
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Sat Nov 14 20:47:06 2026 -0600
+
+    Update 11-14-2026
+    
+    - Created -3_Constants.cns for Statedef -3 states
+
+commit ffcc6bbaf2a74b4938235f2c33230390f7cb2e4c
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Wed Oct 21 15:28:35 2026 -0500
+
+    Update week of Oct 18
+    
+    - Added combo-bility on the Tumble attack
+    - Added a Display Debug to understand the character's body distance from opponent
+    - Messed with juggle and fall.recover settings for specials and supers.
+
+commit 66693cafd1786e3ef4bca73bd42ec106d0200696
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Tue Oct 13 04:40:53 2026 -0500
+
+    Update: 10/12/2026
+    
+    - Fixed the custom state 651 where opponent goes back to their own state after hitting the ground
+    - Made the Lantern Hammer Hyper Finish cinematic more receptive by adding more possibilities in that hyper
+    - Updated dying sound effects
+
+commit 75dea678d9c43bef409f4600333db96d90fcb68e
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Mon Oct 5 14:07:30 2026 -0500
+
+    Update (10/5/2026)
+    
+    - Fixed up Ground hit sound system by creating a custom get-hit state (state 651) and moved the Playsnd controller to Statedef -2 for universal play.
+    - Got all the versions of Twilight Sparkle for a special intro and two victory quotes specified against them.
+    - Currently adding updated voice clips of getting hit and getting knocked out.
+
+commit 103223514416e93413db4771bad17f133552ef04
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Tue Sep 29 02:37:32 2026 -0500
+
+    Log (9/29/2026)
+    
+    - Finally finished the intro animation for special intro for Twilight Sparkle
+    - Added two victory quotes for Rigby and Twilight; currently coding in conditions of when it activates
+    - Currently working on conditions for Twilight Sparkle's intro version to only work on different versions of her created by several authors in the MUGEN community
+    - Made MUGEN version 1.0; victory quotes would not work if not specified.
+    - Added more credit in the new readme
+
+commit c7e1fa04a49d32b0c7008574f8f806aa787ae193
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Sun Sep 27 20:10:47 2026 -0500
+
+    Log (9/27/2026)
+    
+    Fixed scaling equation for zoom in
+
+commit fb0c69bd4dec20942ef9cac33314de5a1300af0e
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Sun Sep 27 15:44:17 2026 -0500
+
+    9/27/2026
+    
+    Fixed numhelper to numexplod mistake
+
+commit e4d885ead29aff3a525514b8b0ff9fa0aa097f6d
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Sun Sep 27 03:16:26 2026 -0500
+
+    Log (9/27/2026)
+    
+    Currently adding special intro against Twilight Sparkle in the MUGEN community
+    - Added the art and sound
+    - Created a special intro animation
+
+commit e88eeff5b7ab18b07812634075775d1ff46df1a7
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Tue Sep 22 01:22:09 2026 -0500
+
+    Log (9/22/2026)
+    
+    mordecai1105.cmd:
+    - Changed Death Punch command to include horizontal-row like buttons instead of the START button
+    - Changed Taunt command to state 196
+    
+    mordecai1105.cns
+    - Did some proper naming convention for intro animation decider
+    - Changed Taunt state from 195 to 196 to add in special intro
+    - Currently working on special intro for Twilight Sparkle (it's... a whole meme about it...)
+    
+    VFX.cns
+    - Made scaling more modular for the Hyper finish cinematic text (effect version)
+    
+    mordecai1105.air
+    - Added animation for special intro for Twilight Sparkle (state 195)
+    - Changed taunt animation to state 196
+    - Resized all hitsparks back to original size due to resizing options in the .sff file
+    
+    mordecai1105.sff
+    - Resized all hitsparks to make it bigger in game
+    
+    Misc.
+    - Currently adding the "Airplanes" song into the character; part of the Twilight Sparkle meme
+    - Added credit to who sung the song in Readme.txt
+
+commit cc01ec0a50f545c804f992a0ffac60dc6b5ca2ae
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Sun Sep 13 23:21:53 2026 -0500
+
+    Log (9/13/2026)
+    
+    - Added Special Finish cinematcs for special moves that KOs opponent
+    - Added a special effect where the character gets turned into a crude drawing based on a specific opponent's special attack
+
+commit a8f3d4ce3e8af008036f831143ed7b865ed6a9bd
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Sat Sep 12 18:14:25 2026 -0500
+
+    Update (9/12/2026)
+    
+    Finally finished all hyper finish cinematics
+    - Made Death Punch Hyper comboable
+    - Modified Death Punch Hyper where it CAN be guardable
+    - Delayed the hit for Death Punch for hyper finish cinematic reasons
+    - Added the text for Death Punch hyper finish
+
+commit 2842af54f3ef6010971d20a995e31d5589c1b9e1
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Tue Sep 8 08:54:50 2026 -0500
+
+    Log (9/8/2026)
+    
+    Continued with hyper finish cinematics, adding Skeet Shot
+    
+    Supers.cns
+    - Modified Skeet Shot's hitbox to include a delay hit for the sake of proper presentation of hyper finish cinematic
+    
+    VFX.cns
+    - Added all the attributes for Skeet Shot, similar to other hypers
+    
+    Animation file (.air)
+    - Added Skeet Shot text into the file for playtime
+    
+    Sprites file (.sff)
+    - Added Skeet Shot text sprite, as shown as bmp in the Workshop folder
+
+commit 8178e91b662fbc5d6ac7b8af9cf7888b7cbc0354
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Mon Sep 7 16:28:59 2026 -0500
+
+    Update (9/7/2026)
+    
+    Continued with the hyper finish cinematics
+    - Added and implemented "The Power" hyper finish cinematic
+
+commit 435dccebc4bf8cf784b3ff755adae2e369a93176
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Fri Sep 4 00:30:50 2026 -0500
+
+    Update (9/4/2026)
+    
+    Continued with the finish cinematics
+    - Added "Lantern Hammer" text onto the mix
+
+commit 1468f839f9673868019c5599e5f137697556eaae
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Wed Sep 2 17:09:35 2026 -0500
+
+    Update (9/2/2026)
+    
+    Continued messing with the Hyper Finish cinematic:
+    - Turned condition "root, stateno = [6000,6020]" into a var(2) variable. Modular access, and fixed the issue of the announcer not speaking if the root states goes longer than 30 ticks
+    - Changed the position and scale of Super Finish effects to be more adaptable to the game's resolution
+    - For fade aways, added the effect on the normal text version of "Society Laser", and made the alpha an expression that holds and fades away the content.
+
+commit 605b0e306145b9f73170576fef5987b734298104
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Wed Sep 2 01:45:55 2026 -0500
+
+    Update (9/2/2026)
+    
+    - Changed conditions for Hit Ground Sound FX; instead of based on position, it's based on a specific hit state (5100)
+    - Changed conditions for stopping the solo music and record scratch in "The Power" hyper; now they also are in affect if the Special/Hyper finish cinematic state (8000) is played.
+    - Currently working on issue where the "Hyper combo KO" announcer doesn't play due to accidently programming where if one of the hyper states doesn't play longer than 30 ticks, it doesn't count.
+    - Fixed the timing on the Hyper Finish background fade effect
+    - Changed conditions and added comments on Glass Break and removing Hyper background; if state 8000 is played, immediate glass break.
+
+commit 1c84153aec1fd7633c9d1774ad54e9f1f097f08d
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Mon Aug 31 18:05:14 2026 -0500
+
+    Update (8/31/2026)
+    
+    - Changed commands for hypers "Society Laser" and "The Power" to make the move more flexible for combo ease.
+    - Added Dramatic Finish SFX and FX
+    - Changed scale for text "Society Laser" to be adaptable for the game's resolution
+    - Added a duplicated text for effect reasons
+    - Continuing to modify Fade away background state block to fade properly
+    - Added another fade effect for the effect version of the text.
+
+commit 7af0ef1f9cebd256bd6158177b21188cd260f1be
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Thu Aug 27 17:36:32 2026 -0500
+
+    Update (8/27/2026)
+    
+    Continued working on the Special Finish cinematics
+    - Added a SFX of the announcer screaming "HYPER COMBO KO!"
+    - Fixed one of the text's position, priority, and scale
+    - Currently working on the fade away for the background and text
+
+commit 6d769203cdf9f8d89df24dc0df06c24fd122b50f
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Wed Aug 26 18:11:59 2026 -0500
+
+    Log (8/26/2026)
+    
+    - Renamed "Hyper Combo Finish!" to "Special/Hyper Finish!"
+    - Added a State -2 block where, after doing the tumble move, Mordecai must land at exactly pos y = 0; he had some issues landing below the ground level
+    - Currently revamping State 8000 for Special/Hyper finishes; currently added Background and text for a hyper combo finish
+    - Changed the animation assets for that to the 40000s; turns out the 30000s were already used for another animation.
+
+commit e55c2113a3e9ff4f9df50c17f77ce81a6ad4905d
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Wed Aug 26 01:51:19 2026 -0500
+
+    Log (8/26/2026)
+    
+    - Currently trying to test the "Hyper Combo Finish!" cinematic
+    - Added a "Constants.cns" file to separate Statedef -2 states to its own file.
+
+commit 06d92aa9e19806c7fe01d5031f35633ed4c7e407
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Mon Aug 24 23:29:18 2026 -0500
+
+    Quick update
+    
+    - Made EX moves unusable if power level is less than 500 points
+    - Clarified that Cyclone is essentially an EX version of a normal throw.
+
+commit f9c3d56a5fb111da12dcc60234623e2b609437d5
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Mon Aug 24 18:28:07 2026 -0500
+
+    Update Mordecai media and add Society Laser sprite
+    
+    Currently adding hyper finish texts in the character
+
+commit 4207343934ab1b4ef10ed8b4d7f468b08fa0de07
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Thu Aug 20 08:20:41 2026 -0500
+
+    Refine Cyclone EX throw behavior and VFX
+    
+    Rework Cyclone (EX throw) states and effects: renumbered/cleaned state labels (to 1040), added EX aftereffects, sounds for impact and velocity, spark explod on wall hit, adjusted velocity/gravity and animations for proper fall behavior. Added VFX Disappear state (21000) and a placeholder Statedef for Hyper Combo finish. Updated character media (mordecai1105.sff, .snd) and added workshop sprite assets (Regular Show.png, Regular Show_result.bmp) to the Workshop folder to support the visual changes. These changes improve visuals, sounds, and hit/wall interactions.
+
+commit 047edbb952c933f2d60275c7aae005864cf49ebe
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Tue Aug 18 19:29:58 2026 -0500
+
+    Add Cyclone wall-throw sequence
+    
+    This updates Cyclone's opponent-throw logic to split the hit into a spun-around state, launch state, wall collision, and ground-impact sequence for more natural knockback behavior. It also adds a credit note for the MUGEN/KFM wall-hit reference used in the implementation.
+
+commit 1a991ec20aab6401934a30338723a7b9d8b34a36
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Mon Aug 17 17:41:17 2026 -0500
+
+    Add Cyclone EX effects and rework throw states
+    
+    Introduce EX after-effects and polish Cyclone throw behavior across CNS/CMD files. Added State 1035 (EX SFX, AfterImage, PalFX, Explod) and set poweradd for the EX activation. Reworked throw flow: HitDef now routes to states 1041/1042, chip damage increased (-90 → -140), wall-hit selfstate uses edge-distance triggers (value=227), and SFX timings/ids adjusted (whoosh/final whoosh). CMD change: activation condition updated to statetype != A to block air activation. Minor physics tweaks: added fall velocities and a ground-hit PlaySnd for state 650.
+
+commit f97ab973cc8b972e8df70fcc4456402864747168
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Sat Aug 15 15:46:10 2026 -0500
+
+    Add fall sound effect; remove Benson assist
+    
+    Remove the Assist 1006 (Benson) state block from Specials.cns. Add a PlaySnd entry for State 1023 to play S40,4 on channel 5 when vel y > 0 (persistent = 0). Update mordecai1105.cns StopSnd to also stop the sound when PrevStateNo = 1023. These changes ensure the new fall sound plays and is properly stopped, and remove the unused assist state.
+
+commit f4d640fdd863927b28475e0832c05cb01143494a
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Fri Aug 14 16:52:42 2026 -0500
+
+    Mordecai: fall sounds & state transition fixes
+    
+    Add proper fall sound handling and refine state transitions for Mordecai.
+    
+    - Add ignorehitpause and PlaySnd for tumble/fall states; add StopSnd (State -2) to stop fall sound when prev state was 1035.
+    - Change crash landing ChangeState to go to 5100 (Crash Land) instead of 0; rename labels for clarity.
+    - Make supers (6000, 6002) airborne-capable: type S -> U and physics S -> N; add ChangeState branches to return to fall (50) when in air and idle (0) when grounded.
+    - Update .cmd triggers: remove statetype != A checks and add triggers for extra midair states (600–650).
+    - Update soundbank and add two workshop sound effect files.
+
+commit 1147cd3a963478d0649cfe5058a9cf32e5098fa0
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Thu Aug 13 00:28:05 2026 -0500
+
+    Add air tumble EX and refine tumble behavior
+    
+    Introduce new air tumble states (1030 light/medium and 1035 EX) with position/velocity, angle, spin, and gravity handling; add EX visual/sound effects (AfterImage, PalFX, Explod) and tweak HitDef parameters (damage, sparks, sounds, fall/chain behavior). Update command file to route aerial tumble commands to the new states. Also adjust several ground/air velocity values across existing states for smoother knockback and landing behavior.
+
+commit cd1a94997ac526a3d95dead3784957d29f7ec294
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Tue Aug 11 18:44:00 2026 -0500
+
+    Adjust airjuggle and add juggle/chain flags
+    
+    Increase airjuggle from 15 to 60 to allow longer aerial combos and add `juggle = 5` in Specials.cns. Ensure `air.fall = 1` is set in the after-effects state and add `chainid`/`chainID = -1` to both files to prevent unintended chaining. Small ordering/spacing tweaks in related states.
+
+commit 77b7905beaff07e1fca492ace50702bf70025097
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Mon Aug 10 18:33:58 2026 -0500
+
+    Update hit behavior and add ground-hit SFX
+    
+    Change guardflag from MA to HA and adjust ground/air hit velocities to control knockback. Add down.bounce and fall parameters to create a ground bounce and immediate fall behavior (no recover). Introduce a new State 1023 PlaySnd block to play S5 on ground hit when enemy is near (pos y > 0), with persistent=0 and ignorehitpause=1.
+
+commit 619f5a5434e2c510f0e94d141af6ca91eb6a7b7e
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Thu Aug 6 13:44:43 2026 -0500
+
+    Tumble EX rework, command updates & sounds
+    
+    Rework Tumble EX and related commands; adjust hit damages and add audio. Specials.cns: reduced some HitDef damage (15→10), fully overhauled Statedef 1023 (EX) — changed poweradd, added EX SFX/AfterImage/PalFX/Explod, adjusted velocities, angle, PlaySnd, and drastically increased Tumble hit damage/props. mordecai1105.cmd: changed inputs for "Society Laser" and "The Power" to double-motion, added Tumble (EX) command variants, added Hyper triggers for Society Laser and Lantern Hammer and a Tumble EX ChangeState. Media: updated mordecai1105.snd and added two workshop sound assets (BOING 2.wav and a Boing mp3).
+
+commit 38e964b950734aca6f8308a3b79e6c300f2abb09
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Wed Aug 5 16:54:54 2026 -0500
+
+    Refactor Tumble moves: split, tune timing/sfx
+    
+    Split the single Tumble into Light/Medium/Strong variants: added commands (Tumble (light|medium|strong)) and corresponding ChangeState entries to states 1020/1021/1022. Tuned launch velocities (x = 5/10/15, y = -20), reduced timing triggers from >=16 to >=12, and added spin AngleDraw (value = time*-10, ignorehitpause). Standardized whoosh SFX to S0,5, randomized sparkno and corrected sparkxy, added occasional "Huh!" sound, and require time>12 before landing/returning to idle. Cleaned up state labels and replaced mismatched old state blocks accordingly.
+
+commit 705ca1c23fc3d0ce6f283b7c3e12c075c9441b97
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Tue Aug 4 17:13:54 2026 -0500
+
+    Update Mordecai states, sounds, and commands
+    
+    Refactor Mordecai character files: remove/adjust ignorehitpause entries, rename/refactor special state 1009 -> 1020 (velocity, angle, spin, sounds, hit behavior), and change tumble state to 1020. Update Supers to set ignorehitpause and adjust hitsound/guardsound. Add/enable multiple State -1 triggers (Zankou variants, hypers, FINISHER, Zankou EX, Skeet Shot, The Power) and restore Guard Counter. Update command input for Tumble to accept D, DF, F, a.
+
+commit 045fcec800e8202df35cb6394c040db014ddf39b
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Wed Jul 29 18:58:53 2026 -0500
+
+    Buff Zankou EX; sound/VFX & hitpause fixes
+    
+    Tuned Zankou EX (State 1014): increased velset (20→30), adjusted animelem trigger, raised pausetime (8→30), randomized sparkno, changed hitsound index, and added a red EnvColor flash on hit (with ignorehitpause). Added ignorehitpause to PlaySnd entries in Assists.cns so sounds play during hitpause. Minor .def comment formatting cleanup. These changes strengthen the EX attack and ensure sound/VFX behave correctly during hitpause.
+
+commit e6f2ae36f174bf6f9343f3484cd7bbbd9f9e5584
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Wed Jul 29 00:04:23 2026 -0500
+
+    Zankou EX: buff, effect, audio & sprites
+    
+    Buff Zankou EX and add its visual/audio assets. Changed EX startup timing (time -1 -> 30), swapped explod animation to action 15002 with new position/scale, and increased HitDef damage (45,10 -> 135,30). Removed redundant StopSnd state and added a PlaySnd state plus a ChangeState to return to idle. Added Begin Action 15002 frames to mordecai1105.air and updated the .sff (sprite sheet) to include the new EX effect frames.
+
+commit b6fbcc7c52aa14e2faafdf7d8ff9347764ca333f
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Mon Jul 27 23:58:56 2026 -0500
+
+    Add EX visuals, tweak timing, comment Zankou
+    
+    Added EX visual/sound effects (State 1013) to Specials.cns — PlaySnd, AfterImage, PalFX and Explod — and adjusted the EX transition timing (ChangeState trigger time 35 -> 10). Reduced velset backing distance (-5 -> -10). Commented out the Zankou Light/Medium/Strong automatic ChangeState (-1) triggers in mordecai1105.cmd to prevent unintended activations. Updated New Readme.txt credits to include RoySquadRocks (EX visual effects) and an extra DJHannaibalRoyce credit.
+
+commit 40f36a3019aa35440b076047b80ec096cf8db1b9
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Fri Jul 24 01:59:38 2026 -0500
+
+    Log (7/23/2026)
+    
+    Fixed palletes mapping issues to prevent any color changes throughout the match. 🎨
+
+commit 626baf2b0e5bfcd08ab87a7d435d9f196be9f6ea
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Wed Jul 22 22:30:54 2026 -0500
+
+    Balance Death Punch super move timing
+    
+    Adjusted animation frame timing for the Reverse White Flash effect (10→4 frames), modified effect timings and priorities, added RemoveExplod states for proper cleanup, and removed unused Death Punch aftermath state (6012). Updated spark effect reference and fixed state trigger timing.
+
+commit cecc53371ae6752d48bcf4bf14d26e9d90a27d99
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Tue Jul 21 22:22:59 2026 -0500
+
+    Add reverse white flash & adjust super states
+    
+    Introduce a "Reverse White Flash" explod and timing tweaks for the super sequence. Supers.cns: set removetime/persistent flags, shorten pause/movetime to 360, add State 6011 explod (anim ID 20006), PlaySnd, VelSet and ChangeState branches to transition into hit state; remove the large legacy Lv3/hyper portrait block and reassign the hit/vel entries to State 6012. Media/mordecai1105.air: add Begin Action 20006 frames for the Reverse White Flash animation. Keeps super behavior consistent and adds the new visual/SFX.
+
+commit 556c0de7e7854093bfd1762d00774adefe562075
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Tue Jul 21 00:22:43 2026 -0500
+
+    Mordecai edit: pause, AIR tweak, palettes removed
+    
+    Update Mordecai character: extend and refine pause behavior in Supers.cns (State 6011) — increase time and set movetime, remove redundant pause-on-explosion block, and add removetime/pausemovetime tweaks. Add a 60-frame entry to Action 20001 in mordecai1105.air. Remove multiple unused .act palette files from mordecai1105.sff Palletes.
+
+commit a16ce7137b1ecf03a392ba86f13b4e292efa569d
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Fri Jul 17 01:03:59 2026 -0500
+
+    Add explosion pause, sound & explod tweaks
+    
+    Replace State 6011 Explod with a Pause state to freeze action on movehit, add a PlaySnd entry to play the explosion S20000, and recreate the Explod in screen space with adjusted pos and scaling (GameWidth/320, GameHeight/240). Also updated mordecai1105.snd and added two workshop WAVs for the explosion effect. Purpose: pause gameplay during the explosion, play the sound, and ensure the explosion graphic is positioned/scaled correctly on screen.
+
+commit 2bf7c1cf120bd771d38ff88c1666d09fe68296bd
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Wed Jul 15 22:34:53 2026 -0500
+
+    Add explosion VFX animation to Mordecai super
+    
+    Implement explosion effect for the Death Punch super move by adding a 55-frame animation sequence. Updates include:
+    - New explosion animation frames (20005 action with looping frames from sprites)
+    - Explod effect triggered on hit with screen-space positioning
+    - State management fix: corrected state labels from 20000 to 6011
+    - VFX persistence adjustment for cleaner effect behavior
+    - Added 55 BMP sprite frames for the explosion animation sequence (workshop only; will be removed upon publish)
+
+commit 4ccb15eb427d3801d9a44d4abfc963965b6438ef
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Tue Jul 14 17:01:30 2026 -0500
+
+    Log (7/14/2026)
+    
+    Added animation for the explosion. Still trying to figure out how to implement the explosion sprites
+
+commit c05ab388668e75b59b53f4d132849f86484a56fe
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Mon Jul 13 21:50:15 2026 -0500
+
+    Log (7/13/2026)
+    
+    - Currently working on adding an explosion animation into Mordecai's Level 3 hyper 🚧
+
+commit bbd4e126263f19d46fc8457d714952086311355f
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Wed Jul 8 14:49:33 2026 -0500
+
+    Refactor White Flash VFX and cleanup headers
+    
+    Move the White Flash VFX out of VFX.cns into Supers.cns (added Explod state and associated PlaySnd/HitDef states), remove the duplicate white-flash block, and adjust sound trigger animelem. Shorten action frame durations in mordecai1105.air (action 20004 frames 2->1). Add brief header comments to Assists.cns, Specials.cns, Supers.cns, and VFX.cns, trim extraneous notes in mordecai1105.cns, and tidy New Readme credits.
+
+commit 199e8cb1b98c208e1fdf39aa953e44e0d7924834
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Tue Jul 7 21:17:00 2026 -0500
+
+    Implement white flash VFX for Mordecai super
+    
+    Add new white flash visual effect (Action 20004) for Mordecai's super move, including animation frames and sprite assets. Simplify background positioning logic and update sprite resources from PCX to AVIF format with standardized naming.
+
+commit ad63415d5f30852024b5c8838655623dd0259088
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Mon Jul 6 09:52:27 2026 -0500
+
+    Add park background effect to Mordecai super
+    
+    Add dynamic park background visual effect to the Mordecai character's super attack using Explod with responsive scaling and positioning. Update credits to acknowledge the dynamic positioning/scaling logic source. Include new white flash sprite asset and update version date.
+
+commit 3c398da8e1448c8857df1e06536ad26ef24d6593
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Tue Jun 30 13:08:36 2026 -0500
+
+    Add white flash VFX to super move
+    
+    Adds a new white flash visual effect (state 20003) that triggers during the super move. Reduces initial pause from 120 to 60 frames and creates a helper to spawn the flash effect. The new VFX state includes a flash animation that fades out over 60 frames. Also updates VFX state 20002 timing and color description.
+
+commit a28bbe8d949ca2ba97d562d8d1c5c1e11005ff15
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Tue Jun 30 01:24:14 2026 -0500
+
+    Refactor super sequence and update SFX
+    
+    Shorten SuperPause timings and repoint the transition to state 6011 (change value/ctrl). Remove the previous large-hit / camera-shake / burst SFX and related hitdef/velocity blocks from the super sequence and replace them with a simpler PlaySnd and Pause sequence. Update audio assets: modify mordecai1105.snd and replace undertale transform SFX mp3 with a wav in the workshop sound effects folder.
+
+commit 30258db0a6d73ab9d75957ea28495085e3e1e871
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Thu Jun 25 14:52:35 2026 -0500
+
+    Update Mordecai media and add background sprite
+    
+    Adjust action index in mordecai1105.air (change [Begin Action 20002] to [Begin Action 20003] and add a reference line for 20002). Replace/update the binary sprite archive mordecai1105.sff (added the regular show park background). Add regular-show-park-background.pcx to the Workshop sprites folder (temporary asset; remove before making a published copy).
+
+commit e46aa20c1ab64e5fae38e9d9afb923189bb597b8
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Wed Jun 24 17:49:08 2026 -0500
+
+    Add Duck Game–inspired visuals and assets
+    
+    Annotate Supers.cns states with Duck Game credit and remove the Level 3 SuperPause/hyper portrait sequence (6010) to disable the previous hyper sequence. Add a new Action (20002) for a "Regular Show" background in the .air and update the .sff resource. Import a set of workshop sprite frames and a zip (ezgif-...-png-split) used for the new visuals. Update README credits to include DJHannaibalRoyce and clarify Level 3 portrait/flash credits.
+
+commit d3c594e4429ec24b92d5ab0bbfa91059dbf0ce73
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Tue Jun 23 18:41:19 2026 -0500
+
+    Update Supers trigger and add workshop assets
+    
+    Replace animelemtime-based trigger with a time-based condition in Supers.cns (removed triggerall; set trigger1 = (time > 25) && numhelper(20002) = 0) to control transition timing. Also add various workshop media assets (undertale transform SFX.mp3, two video files, edited punch video, sprite ZIP, park and theme background images) under the Workshop (remove upon making a published copy) folder for editing/asset preparation.
+
+commit 69c99d6da2c2ceb77ad5dd35a91703ade3f2f2b8
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Mon Jun 22 22:30:35 2026 -0500
+
+    Adjust Hyper Portrait timing and add credits
+    
+    Remove an unused persistent flag in Supers.cns; tweak VFX.cns by adding attribution comments (Pots, OHMSBY), shortening the Hyper Portrait fade-in/out timing (fade-in now <=10, fade-out from >=31) and re-enable the Disappear state to destroy the explod when none remain. Add New Readme.txt with credits for OHMSBY and Pots.
+
+commit 11d27ee307eef2c3233d7100d8edbd68506368a7
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Mon Jun 22 15:06:13 2026 -0500
+
+    Make Hyper background persistent and loop
+    
+    Keep the Hyper background/portrait active longer and loop its animation. Supers.cns: set persistent flags on Hyper states and add triggerall = animelemtime(3) = 60 to delay the transition (state 20000). VFX.cns: comment out the RemoveExplod/DestroySelf states for id 20000 so the portrait isn't removed prematurely. mordecai1105.air: add LoopStart in Begin Action 20000 to enable looping the portrait frames. Also update several desktop.ini metadata files.
+
+commit 83ea556a4974c484090d232cd4ea015802a75086
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Thu Jun 18 17:56:29 2026 -0500
+
+    Rename Helpers to Assists; add Level 3 VFX
+    
+    Rename Helpers.cns to Assists.cns and update .def to reference the new filename. Move Level 3 background/palette and Hyper Portrait VFX into a new Statedef (20002) in VFX.cns to centralize visual effects, including bgpalfx, explod, fade in/out, and cleanup states. In Supers.cns, replace the inline Level 3 flash states with a helper instantiation (stateno 20002) and change the transition logic to check numhelper(20002) = 0; also adjust a pausetime value from 60,15 to 60,60. These changes modularize VFX handling and make the Level 3 sequence driven by a helper/explod lifecycle rather than embedded states.
+
+commit 92b6c79e8155d73f91e83e8fda02f93366e25b59
+Author: Ndubueze Echefu <endyechefu2nd@gmail.com>
+Date:   Thu Jun 18 17:13:52 2026 -0500
+
+    Rename mordecai1105 folder; tweak Supers/VFX
+    
+    Moved/renamed the character files from 'mordecai1105' into 'Mordecai (After Edit)' and added a 'Mordecai (Before Edit)' asset set (many palettes, media, sound and workshop files). Made small code fixes: in Coding/Supers.cns adjusted pausetime from 60,60 to 60,15 and refactored State 6003 (removed StopSnd state, added labeled PlaySnd state and ChangeState label). In Coding/VFX.cns fixed trigger4 expression to include the parent movehit check and removed an extra '&&'.

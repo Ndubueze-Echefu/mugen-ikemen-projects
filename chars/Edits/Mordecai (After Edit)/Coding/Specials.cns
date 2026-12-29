@@ -1,0 +1,1274 @@
+;Coding for Special moves
+
+;---------------------------------------------------------------------------
+; Call Assist - Pops
+[Statedef 1000]
+type    = S
+physics = S
+juggle  = 1
+velset = 0,0
+ctrl = 0
+anim = 1000
+
+[State 1000, Spawn Pops in]
+type = Helper
+trigger1 = animelem = 2
+helpertype = normal ;player
+name = "Pops"
+ID = 1001
+stateno = 1001
+pos = -200,-650
+postype = back
+ownpal = 1
+
+[State 1000, "Pops, help me with this!"]
+type = PlaySnd
+trigger1 = time = 0
+value = S2,7
+channel = 1
+
+[State 1000, Go back to Idle State after calling]
+type = ChangeState
+trigger1 = AnimTime = 0
+value = 0
+ctrl = 1
+;---------------------------------------------------------------------------
+; Call Assist - Muscle Man
+[Statedef 1002]
+type    = S
+physics = S
+juggle  = 1
+velset = 0,0
+ctrl = 0
+anim = 1000
+
+[State 1002, Spawn in Muscle Man]
+type = Helper
+trigger1 = animelem = 2
+helpertype = normal ;player
+name = "Muscle Man"
+ID = 1001
+stateno = 1003
+pos = -100,0
+postype = back
+ownpal = 1
+
+[State 1002, "Muscle Man!"]
+type = PlaySnd
+trigger1 = time = 0
+value = S2,11
+channel = 1
+volumescale = 100
+
+[State 1002, Go back to Idle State]
+type = ChangeState
+trigger1 = AnimTime = 0
+value = 0
+ctrl = 1
+
+;---------------------------------------------------------------------------
+; Call Assist - Benson
+[Statedef 1005]
+type    = S
+physics = S
+juggle  = 1
+velset = 0,0
+ctrl = 0
+anim = 1000
+
+[State 1005, Spawn Benson]
+type = Helper
+trigger1 = animelem = 2
+helpertype = normal ;player
+name = "Benson"
+ID = 1001
+stateno = 1006
+pos = -640,0
+postype = p1
+ownpal = 1
+
+[State 1000, "Benson!"]
+type = PlaySnd
+trigger1 = time = 0
+value = S2,12
+channel = 1
+
+[State 1005, Go back to Idle State]
+type = ChangeState
+trigger1 = AnimTime = 0
+value = 0
+ctrl = 1
+
+;---------------------------------------------------------------------------
+;Zankou - Light
+[Statedef 1010]
+type    = S
+movetype= A
+physics = S
+juggle  = 1
+velset = 10,0
+ctrl = 0
+anim = 1005
+poweradd = 35
+sprpriority = 2
+
+[State 1010, Heavy Punch Swing]
+type = PlaySnd
+trigger1 = animelem = 2
+value = S0,5
+
+[State 1010, Tackle]
+type = HitDef
+trigger1 = animelem = 2
+attr = S, SA
+damage = 21, 3
+animtype = Light
+guardflag = MA
+hitflag = MAF
+priority = 3, Hit
+pausetime = 8, 8
+sparkno = s7020 + (random % 8)
+sparkxy = -10, -130
+hitsound = s5, 0
+guardsound = s6, 1
+ground.type = High
+ground.slidetime = 5
+ground.hittime  = 12
+ground.velocity = -12
+airguard.velocity = -12,0
+air.type = High
+air.velocity = -12,0
+air.hittime = 12
+fall = 0
+
+[State 1010, Beak Poke]
+type = HitDef
+trigger1 = animelem = 4
+attr = S, SA
+damage = 49, 4
+animtype = Heavy
+guardflag = MA
+hitflag = MAF
+priority = 3, Hit
+pausetime = 8, 8
+sparkno = s7020 + (random % 8)
+sparkxy = -10, -130
+hitsound = s5, 12
+guardsound = s6, 1
+ground.type = High
+ground.slidetime = 5
+ground.hittime  = 12
+ground.velocity = -12
+airguard.velocity = -12,0
+air.type = High
+air.velocity = -12,0
+air.hittime = 12
+fall = 1
+
+[State 1010, "WUAH?!"]
+type = PlaySnd
+trigger1 = time = 0
+value = S2,0
+channel = 1
+
+[State 1010, Go back to Idle state]
+type = ChangeState
+trigger1 = AnimTime = 0
+value = 0
+ctrl = 1
+
+;---------------------------------------------------------------------------
+;Zankou - Medium
+[Statedef 1011]
+type    = S
+movetype= A
+physics = S
+juggle  = 1
+velset = 20,0
+ctrl = 0
+anim = 1005
+poweradd = 35
+sprpriority = 2
+
+[State 1011, Heavy Punch Swing]
+type = PlaySnd
+trigger1 = animelem = 2
+value = S0,5
+
+[State 1011, Tackle]
+type = HitDef
+trigger1 = animelem = 2
+attr = S, SA
+damage = 27, 4
+animtype = Medium
+guardflag = MA
+hitflag = MAF
+priority = 3, Hit
+pausetime = 8, 8
+sparkno = s7020 + (random % 8)
+sparkxy = -10, -130
+hitsound = s5, 4
+guardsound = s6, 1
+ground.type = High
+ground.slidetime = 5
+ground.hittime  = 12
+ground.velocity = -12
+airguard.velocity = -12,0
+air.type = High
+air.velocity = -12,0
+air.hittime = 12
+fall = 0
+
+[State 1011, Beak Poke]
+type = HitDef
+trigger1 = animelem = 4
+attr = S, SA
+damage = 63, 5
+animtype = Heavy
+guardflag = MA
+hitflag = MAF
+priority = 3, Hit
+pausetime = 8, 8
+sparkno = s7020 + (random % 8)
+sparkxy = -10, -130
+hitsound = s5, 13
+guardsound = s6, 1
+ground.type = High
+ground.slidetime = 5
+ground.hittime  = 12
+ground.velocity = -12
+airguard.velocity = -12,0
+air.type = High
+air.velocity = -12,0
+air.hittime = 12
+fall = 1
+
+[State 1011, "WUAH?!"]
+type = PlaySnd
+trigger1 = time = 0
+value = S2,0
+channel = 1
+
+[State 1011, Go back to Idle state]
+type = ChangeState
+trigger1 = AnimTime = 0
+value = 0
+ctrl = 1
+
+;---------------------------------------------------------------------------
+;Zankou - Strong
+[Statedef 1012]
+type    = S
+movetype= A
+physics = S
+juggle  = 1
+velset = 30,0
+ctrl = 0
+anim = 1005
+poweradd = 35
+sprpriority = 2
+
+[State 1012, Heavy Punch Swing]
+type = PlaySnd
+trigger1 = animelem = 2
+value = S0,5
+
+[State 1012, Tackle]
+type = HitDef
+trigger1 = animelem = 2
+attr = S, SA
+damage = 33, 5
+animtype = Heavy
+guardflag = MA
+hitflag = MAF
+priority = 3, Hit
+pausetime = 8, 8
+sparkno = s7020 + (random % 8)
+sparkxy = -10, -130
+hitsound = s5, 5
+guardsound = s6, 1
+ground.type = High
+ground.slidetime = 5
+ground.hittime  = 12
+ground.velocity = -12
+airguard.velocity = -12,0
+air.type = High
+air.velocity = -12,0
+air.hittime = 12
+fall = 0
+
+[State 1012, Beak Poke]
+type = HitDef
+trigger1 = animelem = 4
+attr = S, SA
+damage = 77, 6
+animtype = Heavy
+guardflag = MA
+hitflag = MAF
+priority = 3, Hit
+pausetime = 8, 8
+sparkno = s7020 + (random % 8)
+sparkxy = -10, -130
+hitsound = s5, 14
+guardsound = s6, 1
+ground.type = High
+ground.slidetime = 5
+ground.hittime  = 12
+ground.velocity = -12
+airguard.velocity = -12,0
+air.type = High
+air.velocity = -12,0
+air.hittime = 12
+fall = 1
+
+[State 1012, "WUAH?!"]
+type = PlaySnd
+trigger1 = time = 0
+value = S2,0
+channel = 1
+
+[State 1012, Go back to Idle state]
+type = ChangeState
+trigger1 = AnimTime = 0
+value = 0
+ctrl = 1
+
+;---------------------------------------------------------------------------
+;Zankou - EX (Startup)
+[Statedef 1013]
+type    = S
+movetype= A
+physics = S
+juggle  = 1
+velset = -10,0; Back up a bit
+ctrl = 0
+anim = 1020; Startup animation
+poweradd = -500; EX move will cost ya! 👀
+sprpriority = 2
+
+
+;=======================AFTER EFFECTS EX (Coding inspired from RoySquadRocks)===============
+[State 1013, EX Activation SFX]
+type = PlaySnd
+trigger1 = Animelem = 1
+value = S10,3
+
+[State 1013, Cool EX Afterimage]
+type = AfterImage
+trigger1 = Time = 0
+length = 15
+palbright = 30,30,30
+palcontrast = 140,140,140
+paladd = -10,-10,-10
+palmul = 0.85,0.85,0.85
+timegap = 1
+framegap = 2
+trans = Add
+time = 30
+
+[State 1013, Flicker character with EX]
+type = PalFX
+trigger1 = Time%3 = 0
+time = 1
+add = 256,256,0
+mul = 128,128,64
+invertall = 0
+
+[State 1013, EX Spark Animation]
+type = Explod
+trigger1 = AnimElem = 1
+id = 3
+anim = 15002
+pos = -3,-106
+scale = 1.5,1.5
+sprpriority = 8
+ownpal = 0
+facing = 1
+;============================================================================================
+
+[State 1013, Go to part 2 for this EX]
+type = ChangeState
+trigger1 = time = 10
+value = 1014
+;====================================================================================
+;---------------------------------------------------------------------------
+;Zankou - EX (Attack)
+[StateDef 1014]   
+type = S
+movetype = A
+physics = S
+velset = 30,0; CHARGE!
+anim = 1021; Attack Animation
+sprPriority = 2
+
+[State 1014, Really Big Swing]
+type = PlaySnd
+trigger1 = animelem = 2
+value = S0,6
+
+
+[State 1014, HUGE slash]
+type = HitDef
+trigger1 = animelem = 3
+attr = S, SA
+damage = 135, 30
+animtype = Heavy
+guardflag = MA
+hitflag = MAF
+priority = 3, Hit
+pausetime = 30, 30
+sparkno = s7020 + (random % 8)
+sparkxy = -10, -130
+hitsound = s5, 14
+guardsound = s6, 1
+ground.type = High
+ground.slidetime = 5
+ground.hittime  = 12
+ground.velocity = -12
+airguard.velocity = -12,0
+air.type = High
+air.velocity = -12,0
+air.hittime = 12
+fall = 1
+
+
+[State 1014, Red flash on hit]
+type = EnvColor
+trigger1 = movehit
+value = 255,0,0
+time = 5
+under = 0
+persistent = 0
+ignorehitpause = 1
+
+[State 1014, "HUH?!"]
+type = PlaySnd
+trigger1 = time = 0
+;trigger1 = random < 500
+value = S2,0
+channel = 1
+
+[State 1014, Change back to idle state]
+type = ChangeState
+trigger1 = AnimTime = 0
+value = 0
+ctrl = 1
+
+;---------------------------------------------------------------------------
+;Tumble (ground) - Light
+[Statedef 1020]
+type    = S
+movetype= A
+velset = 0,0
+poweradd= 15
+juggle = 15
+ctrl = 0
+anim = 1007
+
+
+[State 1020, Launch velocity]
+type = VelAdd
+trigger1 = Animelem = 3
+x = 5
+y = -20
+
+[State 1020, Gravity velocity]
+type = VelAdd
+triggerall = time >= 12
+trigger1 = 1
+y = 1
+
+[State 1020, Spiiiinnn! 😵‍💫]
+type = AngleDraw
+triggerall = time >= 12
+trigger1 = 1
+value = time*-10
+ignorehitpause = 1
+
+[State 1020, Whoosh sound effect]
+type = PlaySnd
+trigger1 = time >= 12
+trigger1 = timemod = 4,0
+value = S0,5
+
+[State 1020, Tumble over opponent]
+type = HitDef
+trigger1 = time >= 12
+trigger1 = timemod = 4,0
+attr = A, SA
+damage = 10, 3
+animtype = Heavy
+guardflag = HA
+hitflag = MAF
+priority = 3, Hit
+pausetime = 8, 8
+sparkno = s7020 + (random % 8)
+sparkxy = -10, 0
+hitsound = s5, 2
+guardsound = s6, 1
+ground.type = High
+ground.slidetime = 5
+ground.hittime  = 12
+ground.velocity = -4
+airguard.velocity = -1.9,-.8
+air.type = High
+air.velocity = -1.4,-3
+air.hittime = 12
+
+[State 1020, "Huh!"]
+type = PlaySnd
+trigger1 = time = 0
+trigger1 = random < 500
+value = S2,6
+channel = 1
+
+
+[State 1020, Land and change back to idle]
+type = ChangeState
+triggerall = time > 12
+trigger1 = pos y > 0
+trigger1 = vel y >= 0
+value = 52
+ctrl = 1
+
+;---------------------------------------------------------------------------
+;Tumble (ground) - Medium
+[Statedef 1021]
+type    = S
+movetype= A
+velset = 0,0
+poweradd= 15
+juggle = 15
+ctrl = 0
+anim = 1007
+
+
+[State 1021, Launch velocity]
+type = VelAdd
+trigger1 = Animelem = 3
+x = 10
+y = -20
+
+[State 1021, Gravity velocity]
+type = VelAdd
+triggerall = time >= 12
+trigger1 = 1
+y = 1
+
+[State 1021, Spiiiinnn! 😵‍💫]
+type = AngleDraw
+triggerall = time >= 12
+trigger1 = 1
+value = time*-10
+ignorehitpause = 1
+
+[State 1021, Whoosh sound effect]
+type = PlaySnd
+trigger1 = time >= 12
+trigger1 = timemod = 4,0
+value = S0,5
+
+[State 1021, Tumble over opponent]
+type = HitDef
+trigger1 = time >= 12
+trigger1 = timemod = 4,0
+attr = A, SA
+damage = 10, 3
+animtype = Heavy
+guardflag = MA
+hitflag = MAF
+priority = 3, Hit
+pausetime = 8, 8
+sparkno = s7020 + (random % 8)
+sparkxy = -10, 0
+hitsound = s5, 2
+guardsound = s6, 1
+ground.type = High
+ground.slidetime = 5
+ground.hittime  = 12
+ground.velocity = -4
+airguard.velocity = -1.9,-.8
+air.type = High
+air.velocity = -1.4,-3
+air.hittime = 12
+
+[State 1021, "Huh!"]
+type = PlaySnd
+trigger1 = time = 0
+trigger1 = random < 500
+value = S2,6
+channel = 1
+
+
+[State 1021, Land and change back to idle]
+type = ChangeState
+triggerall = time > 12
+trigger1 = pos y > 0
+trigger1 = vel y >= 0
+value = 52
+ctrl = 1
+
+;---------------------------------------------------------------------------
+;Tumble (ground) - Strong
+[Statedef 1022]
+type    = S
+movetype= A
+velset = 0,0
+poweradd= 15
+juggle = 15
+ctrl = 0
+anim = 1007
+
+
+[State 1022, Launch velocity]
+type = VelAdd
+trigger1 = Animelem = 3
+x = 15
+y = -20
+
+[State 1022, Gravity velocity]
+type = VelAdd
+triggerall = time >= 12
+trigger1 = 1
+y = 1
+
+[State 1022, Spiiiinnn! 😵‍💫]
+type = AngleDraw
+triggerall = time >= 12
+trigger1 = 1
+value = time*-10
+ignorehitpause = 1
+
+[State 1022, Whoosh sound effect]
+type = PlaySnd
+trigger1 = time >= 12
+trigger1 = timemod = 4,0
+value = S0,5
+
+[State 1022, Tumble over opponent]
+type = HitDef
+trigger1 = time >= 12
+trigger1 = timemod = 4,0
+attr = A, SA
+damage = 10, 3
+animtype = Heavy
+guardflag = MA
+hitflag = MAF
+priority = 3, Hit
+pausetime = 8, 8
+sparkno = s7020 + (random % 8)
+sparkxy = -10, 0
+hitsound = s5, 2
+guardsound = s6, 1
+ground.type = High
+ground.slidetime = 5
+ground.hittime  = 12
+ground.velocity = -4
+airguard.velocity = -1.9,-.8
+air.type = High
+air.velocity = -1.4,-3
+air.hittime = 12
+
+[State 1022, "Huh!"]
+type = PlaySnd
+trigger1 = time = 0
+trigger1 = random < 500
+value = S2,6
+channel = 1
+
+
+[State 1022, Land and change back to idle]
+type = ChangeState
+triggerall = time > 12
+trigger1 = pos y > 0
+trigger1 = vel y >= 0
+value = 52
+ctrl = 1
+
+;---------------------------------------------------------------------------
+;Tumble (ground) - EX
+[Statedef 1023]
+type    = S
+movetype= A
+velset = 0,0
+poweradd= -500
+ctrl = 0
+anim = 1007
+juggle = 15
+
+;=======================AFTER EFFECTS EX (Coding inspired from RoySquadRocks)===============
+[State 1023, EX Activation SFX]
+type = PlaySnd
+trigger1 = Animelem = 1
+value = S10,3
+
+[State 1023, Cool EX Afterimage]
+type = AfterImage
+trigger1 = Time = 0
+length = 15
+palbright = 30,30,30
+palcontrast = 140,140,140
+paladd = -10,-10,-10
+palmul = 0.85,0.85,0.85
+timegap = 1
+framegap = 2
+trans = Add
+time = 70
+
+[State 1023, Flicker character with EX]
+type = PalFX
+trigger1 = Time%3 = 0
+time = 1
+add = 256,256,0
+mul = 128,128,64
+invertall = 0
+
+[State 1023, EX Spark Animation]
+type = Explod
+trigger1 = AnimElem = 1
+id = 3
+anim = 15002
+pos = -3,-106
+scale = 1.5,1.5
+sprpriority = 8
+ownpal = 0
+facing = 1
+;============================================================================================
+
+[State 1023, Launch velocity]
+type = VelAdd
+trigger1 = Animelem = 3
+x = 5
+y = -30
+
+[State 1023, Gravity velocity]
+type = VelAdd
+triggerall = time >= 12
+trigger1 = 1
+y = 1
+
+[State 1023, Spiiiinnn! 😵‍💫]
+type = AngleDraw
+triggerall = time >= 12
+trigger1 = 1
+value = time*-5
+ignorehitpause = 1
+
+[State 1023, BOING!]
+type = PlaySnd
+trigger1 = Animelem = 3
+value = S40,3
+
+[State 1023, Fall sound effect]
+type = PlaySnd
+trigger1 = vel y > 0
+value = S40,4
+channel = 5
+persistent = 0
+
+[State 1023, Tumble over opponent]
+type = HitDef
+trigger1 = time >= 12
+attr = A, SA
+damage = 135, 15
+animtype = Back
+guardflag = HA
+hitflag = MAF
+priority = 3, Hit
+pausetime = 8, 8
+sparkno = s7018
+sparkxy = -10, 0
+hitsound = s5, 15
+guardsound = s6, 1
+ground.type = High
+ground.slidetime = 5
+ground.hittime  = 12
+ground.velocity = 0, 10
+airguard.velocity = -1.9,-.8
+air.type = High
+air.velocity = 0, 10
+air.hittime = 12
+persistent = 0
+down.bounce = 1
+fall = 1
+air.fall = 1
+fall.yvelocity = -20
+fall.xvelocity = -5
+fall.recover = 0
+chainid = -1
+ignorehitpause = 1
+
+[State 1023, TargetState]
+type = TargetState
+trigger1 = movehit
+value = 651
+persistent = 0
+
+[State 1023, "Huh!"]
+type = PlaySnd
+trigger1 = time = 0
+trigger1 = random < 500
+value = S2,6
+channel = 1
+
+
+[State 1023, Crash Land]
+type = ChangeState
+triggerall = time > 12
+trigger1 = pos y > 0
+trigger1 = vel y >= 0
+value = 5100
+ctrl = 1
+
+;---------------------------------------------------------------------------
+;Tumble (air)
+[Statedef 1030]
+type    = A
+movetype= A
+poweradd= 15
+ctrl = 0
+anim = 1006
+juggle = 5
+
+[State 1030, Raise Mordecai up a bit to align]
+type = PosAdd
+trigger1 = time = 0
+y = -20
+
+
+[State 1030, Gravity velocity]
+type = VelAdd
+trigger1 = 1
+y = 1
+
+[State 1030, Spiiiinnn! 😵‍💫]
+type = AngleDraw
+trigger1 = 1
+value = time*-10
+ignorehitpause = 1
+
+[State 1030, Whoosh sound effect]
+type = PlaySnd
+trigger1 = timemod = 4,0
+value = S0,5
+
+[State 1030, Tumble over opponent]
+type = HitDef
+trigger1 = timemod = 4,0
+attr = A, SA
+damage = 10, 3
+animtype = Heavy
+guardflag = MA
+hitflag = MAF
+priority = 3, Hit
+pausetime = 8, 8
+sparkno = s7020 + (random % 8)
+sparkxy = -10, 0
+hitsound = s5, 2
+guardsound = s6, 1
+ground.type = High
+ground.slidetime = 5
+ground.hittime  = 12
+ground.velocity = -4
+airguard.velocity = -1.9,-.8
+air.type = High
+air.velocity = -1.4,-3
+air.hittime = 12
+
+[State 1030, Land and change back to idle]
+type = ChangeState
+trigger1 = pos y > 0
+trigger1 = vel y >= 0
+value = 52
+ctrl = 1
+;---------------------------------------------------------------------------
+;Tumble (air) - EX
+[Statedef 1035]
+type    = A
+movetype= A
+poweradd= -500
+ctrl = 0
+anim = 1006
+juggle = 5
+
+;=======================AFTER EFFECTS EX (Coding inspired from RoySquadRocks)===============
+[State 1035, EX Activation SFX]
+type = PlaySnd
+trigger1 = Animelem = 1
+value = S10,3
+
+[State 1035, Cool EX Afterimage]
+type = AfterImage
+trigger1 = Time = 0
+length = 15
+palbright = 30,30,30
+palcontrast = 140,140,140
+paladd = -10,-10,-10
+palmul = 0.85,0.85,0.85
+timegap = 1
+framegap = 2
+trans = Add
+time = 70
+
+[State 1035, Flicker character with EX]
+type = PalFX
+trigger1 = Time%3 = 0
+time = 1
+add = 256,256,0
+mul = 128,128,64
+invertall = 0
+
+[State 1035, EX Spark Animation]
+type = Explod
+trigger1 = AnimElem = 1
+id = 3
+anim = 15002
+pos = -3,-106
+scale = 1.5,1.5
+sprpriority = 8
+ownpal = 0
+facing = 1
+;============================================================================================
+
+[State 1035, Gravity velocity]
+type = VelAdd
+trigger1 = 1
+y = 1
+
+[State 1035, Spiiiinnn! 😵‍💫]
+type = AngleDraw
+trigger1 = 1
+value = time*-5
+ignorehitpause = 1
+
+[State 1035, Fall sound effect]
+type = PlaySnd
+trigger1 = time = 0
+value = S40,4
+channel = 5
+
+[State 1035, Tumble over opponent]
+type = HitDef
+trigger1 = 1
+attr = A, SA
+damage = 135, 15
+animtype = Back
+guardflag = HA
+hitflag = MAF
+priority = 3, Hit
+pausetime = 8, 8
+sparkno = s7018
+sparkxy = -10, 0
+hitsound = s5, 15
+guardsound = s6, 1
+ground.type = High
+ground.slidetime = 5
+ground.hittime  = 12
+ground.velocity = 0, 10
+airguard.velocity = -1.9,-.8
+air.type = High
+air.velocity = 0, 10
+air.hittime = 12
+persistent = 0
+down.bounce = 1
+fall = 1
+air.fall = 1
+fall.yvelocity = -20
+fall.xvelocity = -5
+fall.recover = 0
+chainid = -1
+ignorehitpause = 1
+
+[State 1035, TargetState]
+type = TargetState
+trigger1 = movehit
+value = 651
+persistent= 0
+
+[State 1035, Hit Ground Sound FX]
+type = PlaySnd
+trigger1 = enemynear, stateno = 5100
+value = S5,10
+persistent = 0
+ignorehitpause = 1
+
+
+[State 1035, Crash Land]
+type = ChangeState
+trigger1 = pos y > 0
+trigger1 = vel y >= 0
+value = 5100
+ctrl = 1
+;---------------------------------------------------------------------------
+;Cyclone (EX Throw) - Attempt
+[Statedef 1040]
+type    = S
+movetype= A
+physics = N
+juggle  = 0
+velset = 0,0
+ctrl = 0
+anim = 1010
+poweradd = -500
+
+;=======================AFTER EFFECTS EX (Coding inspired from RoySquadRocks)===============
+[State 1040, EX Activation SFX]
+type = PlaySnd
+trigger1 = Animelem = 1
+value = S10,3
+
+[State 1040, Cool EX Afterimage]
+type = AfterImage
+trigger1 = Time = 0
+length = 15
+palbright = 30,30,30
+palcontrast = 140,140,140
+paladd = -10,-10,-10
+palmul = 0.85,0.85,0.85
+timegap = 1
+framegap = 2
+trans = Add
+time = 70
+
+[State 1040, Flicker character with EX]
+type = PalFX
+trigger1 = Time%3 = 0
+time = 1
+add = 256,256,0
+mul = 128,128,64
+invertall = 0
+
+[State 1040, EX Spark Animation]
+type = Explod
+trigger1 = AnimElem = 1
+id = 3
+anim = 15002
+pos = -3,-106
+scale = 1.5,1.5
+sprpriority = 8
+ownpal = 0
+facing = 1
+;============================================================================================
+
+[State 1040, Grab Hitbox]
+type = HitDef
+Trigger1 = Time = 0
+attr = S, NT          ;Attributes: Standing, Normal Throw
+hitflag = M-          ;Affect only ground people who are not being hit
+priority = 1, Miss    ;Throw has low priority, must be miss or dodge type.
+sparkno = -1          ;No spark
+sprpriority = 1       ;Draw in front of p2
+p1facing = ifelse (command = "holdfwd", -1, 1) ;Turn if holding forwards
+p2facing = 1          ;Force p2 to face player
+p1stateno = 1041       ;On success, player changes to state 810
+p2stateno = 1042       ;If hit, p2 changes to state 820 in player's cns
+fall = 1              ;Force p2 into falling down
+hitsound = s8, 0
+
+[State 1040, Change back to idle if failure]
+type = ChangeState
+Trigger1 = AnimTime = 0
+value = 0
+ctrl = 1
+
+;---------------------------------------------------------------------------
+;Cyclone: Throwing the opponent
+[Statedef 1041]
+type    = S
+movetype= A
+physics = N
+anim = 1011
+
+[State 1041, Top Left Side Throw Bind]
+type = TargetBind
+trigger1 = time = 0
+trigger2 = animelem = 5
+trigger3 = animelem = 9
+trigger4 = animelem = 13
+trigger5 = animelem = 17
+trigger6 = animelem = 21
+time = 2
+pos = 60, 0
+
+[State 1041, Bottom Right Side Throw Bind]
+type = TargetBind
+trigger1 = animelem = 3
+trigger2 = animelem = 7
+trigger3 = animelem = 11
+trigger4 = animelem = 15
+trigger5 = animelem = 19
+trigger6 = animelem = 23
+time = 2
+pos = -60, 0
+
+[State 1041, Little collison for a bit]
+type = Width
+trigger1 = AnimElem = 2
+edge = 60,0
+
+[State 1041, Chip damage after hitting wall]
+type = TargetLifeAdd
+trigger1 = p2stateno = 1044
+value = -140
+persistent = 0
+
+[State 1041, Turn the other way around while spinning]
+type = Turn
+trigger1 = AnimElem = 9
+
+[State 1041, Change back to idle state]
+type = ChangeState
+trigger1 = AnimTime = 0
+value = 0
+ctrl = 1
+
+[State 1041, Whoosh SFX]
+type = PlaySnd
+trigger1 = animelem = 3
+trigger2 = animelem = 7
+trigger3 = animelem = 11
+trigger4 = animelem = 15
+trigger5 = animelem = 19
+trigger6 = animelem = 23
+value = S0,5
+
+[State 1041, Final Whoosh SFX]
+type = PlaySnd
+trigger1 = AnimElem = 25
+value = S0,6
+
+[State 1041, Hit Ground Sound FX]
+type = PlaySnd
+trigger1 = p2stateno = 1044
+value = S5,10
+persistent = 0
+ignorehitpause = 1
+
+[State 1041, Velocity sound effect]
+type = PlaySnd
+trigger1 = p2stateno = 1043
+value = S40,5
+persistent = 0
+ignorehitpause = 1
+
+;---------------------------------------------------------------------------
+;Cyclone: Opponent Thrown (spun around)
+[Statedef 1042]
+type    = A
+movetype= H
+physics = N
+velset = 0,0
+
+[State 1042, Change animation to spun around]
+type = ChangeAnim2
+Trigger1 = Time = 0
+value = 1012
+
+[State 1042, Get launched!]
+type = ChangeState
+trigger1 = animtime = 0
+value = 1043
+
+;---------------------------------------------------------------------------
+;Cyclone: Opponent Thrown (thrown off)
+[Statedef 1043]
+type    = A
+movetype= H
+physics = N
+velset = 30,0
+
+[State 1043, Lower character down a bit]
+type = PosSet
+trigger1 = time = 0
+y = 15
+
+[State 1043, Turn around]
+type = Turn
+trigger1 = time = 0 
+
+[State 1043, Change animation thrown off]
+type = ChangeAnim2
+Trigger1 = Time = 0
+value = 5030
+
+;=================(inspired by KFM's Fast Kung Fu Palm hit state)======================
+[State 1043, No scroll]
+type = ScreenBound
+trigger1 = BackEdgeBodyDist < 65
+trigger2 = FrontEdgeBodyDist < 65
+value = 1
+movecamera = 0,1
+
+[State 1043, Hit wall]
+type = ChangeState
+trigger1 = BackEdgeBodyDist <= 20
+trigger2 = FrontEdgeBodyDist <= 20
+value = 1044
+;=======================================================================================
+;-------------------------------------------------------------------------------------------
+;Hit Wall
+[Statedef 1044]
+type    = A
+movetype= H
+physics = N
+
+
+[State 1044, Spark]
+type = Explod
+trigger1 = Time = 0
+anim = F72
+pos = 0, floor (screenpos y) - 115
+postype = back
+sprpriority = 3
+
+[State 1044, Vel Y after hitting wall]
+type = VelSet
+trigger1 = Time = 0
+y = -20
+
+[State 1044, Vel X after hitting wall]
+type = VelSet
+trigger1 = Time = 0
+x = 5
+
+[State 1028, Turn around after hitting wall]
+type = Turn
+trigger1 = (Time = 0) && (BackEdgeDist < 30)
+
+[State 1028, Gravity]
+type = VelAdd
+trigger1 = 1
+y = 1
+
+[State 1028, Self falling animation]
+type = ChangeAnim
+trigger1 = Time = 0
+trigger1 = !SelfAnimExist(5052)
+value = 5050
+
+[State 1028, Self falling animation (diagup type)]
+type = ChangeAnim
+trigger1 = Time = 0
+trigger1 = SelfAnimExist(5052)
+value = 5052
+
+[State 1028, Coming down - normal]
+type = ChangeAnim
+trigger1 = Vel Y > -2
+trigger1 = Anim = 5050
+trigger1 = SelfAnimExist(5060)
+persistent = 0
+value = 5060
+
+[State 1028, Coming down - diagup type]
+type = ChangeAnim
+trigger1 = Vel Y > -2
+trigger1 = Anim = 5052
+trigger1 = SelfAnimExist(5062)
+persistent = 0
+value = 5062
+
+[State 1028, Hit ground]
+type = SelfState
+trigger1 = (Vel y > 0) && (Pos y >= 0)
+value = 5100
