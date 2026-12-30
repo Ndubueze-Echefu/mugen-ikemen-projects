@@ -414,11 +414,6 @@ trigger1 = animelem = 3
 value = S2,14
 channel = 7
 
-[State 6002, Stop screaming "OHHHHH!"]
-type = StopSnd
-trigger1 = animelem = 39
-channel = 7
-
 [State 6002, Change Back to Idle State]
 type = ChangeState
 triggerall = StateType != A

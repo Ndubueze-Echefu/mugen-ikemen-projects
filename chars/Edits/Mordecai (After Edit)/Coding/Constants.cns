@@ -80,32 +80,36 @@ ignorehitpause=1
 [State -2, Remove Hyper Background]
 type = RemoveExplod
 trigger1 = stateno != 6000
-trigger1 = stateno != 6001
-trigger1 = stateno != 6002
-trigger1 = stateno != 6003
-trigger1 = numhelper(10000) = 0
-trigger1 = gethitvar(hittime) > 0
+trigger2 = stateno != 6001
+trigger3 = stateno != 6002
+trigger4 = stateno != 6003
+trigger5 = numhelper(10000) = 0
+trigger6 = gethitvar(hittime) > 0
+;trigger7 = 
 id = 700
 ignorehitpause = 1
 
 [State -2, Aight, stop now...]
 type = StopSnd
-triggerall = PrevStateNo = 6002
 trigger1 = time = 132
-trigger2 = numhelper(8000) = 1
-trigger3 = gethitvar(hittime) > 0
+trigger2 = movetype = H
+trigger2 = PrevStateNo = 6002
 channel = 3
 persistent = 0
 
 [State -2, Record Scratch at the end]
 type = PlaySnd
-triggerall = PrevStateNo = 6002
 trigger1 = Animelem = 39
-trigger2 = numhelper(8000) = 1
-trigger3 = gethitvar(hittime) > 0
+trigger2 = movetype = H
+trigger2 = PrevStateNo = 6002
 value = S6002,0
 channel = 4
 persistent = 0
+
+[State -2, Stop screaming "OHHHHH!"]
+type = StopSnd
+trigger1 = (animelem = 39)
+channel = 7
 
 ;---------------------------------------------------------------------------
 ; States that are executed when in self's state file (use statedef -3)

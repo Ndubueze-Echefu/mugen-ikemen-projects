@@ -461,7 +461,7 @@ type    = S
 movetype= A
 velset = 0,0
 poweradd= 15
-juggle = 15
+juggle = 30
 ctrl = 0
 anim = 1007
 
@@ -538,7 +538,7 @@ type    = S
 movetype= A
 velset = 0,0
 poweradd= 15
-juggle = 15
+juggle = 30
 ctrl = 0
 anim = 1007
 
@@ -615,7 +615,7 @@ type    = S
 movetype= A
 velset = 0,0
 poweradd= 15
-juggle = 15
+juggle = 30
 ctrl = 0
 anim = 1007
 
@@ -694,7 +694,7 @@ velset = 0,0
 poweradd= -500
 ctrl = 0
 anim = 1007
-juggle = 15
+juggle = 30
 
 ;=======================AFTER EFFECTS EX (Coding inspired from RoySquadRocks)===============
 [State 1023, EX Activation SFX]

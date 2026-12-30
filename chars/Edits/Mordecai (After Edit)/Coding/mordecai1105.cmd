@@ -1196,7 +1196,7 @@ triggerall = (Statetype != A)
 triggerall = (p2bodydist x = [0,310]) && (p2bodydist y >= -290)
 triggerall = p2statetype != L
 ;REQUIREMENTS
-trigger1 = random<=var(50)/3
+trigger1 = random<=var(50)/4
 trigger1 = ctrl
 trigger1 = enemynear, time >= 12 || (enemynear, statetype = A && enemynear, movetype = H)
 trigger1 = P2StateNo!= 120 && P2StateNo!= 130 && P2StateNo!= 140 && P2StateNo!= 150 ; not stand guarding
@@ -1225,7 +1225,7 @@ triggerall = (Statetype != A)
 triggerall = (p2bodydist x = [0,505]) && (p2bodydist y >= -290)
 triggerall = p2statetype != L
 ;REQUIREMENTS
-trigger1 = random<=var(50)/3
+trigger1 = random<=var(50)/4
 trigger1 = ctrl
 trigger1 = enemynear, time >= 12 || (enemynear, statetype = A && enemynear, movetype = H)
 trigger1 = P2StateNo!= 120 && P2StateNo!= 130 && P2StateNo!= 140 && P2StateNo!= 150 ; not stand guarding
@@ -1254,7 +1254,7 @@ triggerall = (Statetype != A)
 triggerall = (p2bodydist y >= -290)
 triggerall = p2statetype != L
 ;REQUIREMENTS
-trigger1 = random<=var(50)/3
+trigger1 = random<=var(50)/4
 trigger1 = ctrl
 trigger1 = enemynear, time >= 12 || (enemynear, statetype = A && enemynear, movetype = H)
 trigger1 = P2StateNo!= 120 && P2StateNo!= 130 && P2StateNo!= 140 && P2StateNo!= 150 ; not stand guarding
@@ -1284,7 +1284,7 @@ triggerall = (Statetype != A)
 triggerall = (p2bodydist x = [0,400]) && (p2bodydist y >= -560)
 triggerall = p2statetype != L
 ;REQUIREMENTS
-trigger1 = random<=var(50)
+trigger1 = random<=var(50)/4
 trigger1 = ctrl
 trigger1 = enemynear, time >= 12 || (enemynear, statetype = A && enemynear, movetype = H)
 trigger1 = P2StateNo!= 120 && P2StateNo!= 130 && P2StateNo!= 140 && P2StateNo!= 150 ; not stand guarding
