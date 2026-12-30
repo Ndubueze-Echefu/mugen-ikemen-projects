@@ -2,14 +2,14 @@
 *.sff binary
 
 # MUGEN Animations
-*.air linguist-language=INI
+*.air linguist-language=TOML
 
 # MUGEN Character Definition
-*.def linguist-language=INI
+*.def linguist-language=TOML
 
 # MUGEN Coding
-*.cns linguist-language=INI
-*.st linguist-language=INI
+*.cns linguist-language=TOML
+*.st linguist-language=TOML
 
 # MUGEN Command
-*.cmd linguist-language=INI
+*.cmd linguist-language=TOML
