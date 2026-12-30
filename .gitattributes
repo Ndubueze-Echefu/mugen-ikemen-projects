@@ -1,0 +1,15 @@
+# MUGEN Sprites
+*.sff binary
+
+# MUGEN Animations
+*.air linguist-language=INI
+
+# MUGEN Character Definition
+*.def linguist-language=INI
+
+# MUGEN Coding
+*.cns linguist-language=INI
+*.st linguist-language=INI
+
+# MUGEN Command
+*.cmd linguist-language=INI
