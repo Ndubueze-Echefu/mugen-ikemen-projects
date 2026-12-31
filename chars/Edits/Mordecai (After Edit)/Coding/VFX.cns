@@ -430,7 +430,7 @@ postype = back
 bindtime = -1
 removetime = 98
 scale = 1,1
-supermove = 1
+supermovetime = -1
 ontop = 1
 sprpriority = 100
 pausemovetime = -1
@@ -439,7 +439,7 @@ pausemovetime = -1
 type = modifyexplod
 trigger1 = time <= 10
 trans = addalpha
-alpha = 25*(time-0),256-(25*(time-0))
+alpha = 25*(time),256-(25*(time))
 id = 20000
 
 [State 20002, Hyper Portrait: Fade Out]
@@ -480,6 +480,7 @@ trigger2 = (parent, stateno = 6001) && (parent, animelem = 23); For Hyper: Lante
 trigger3 = (parent, stateno = 6002) && (parent, animelem = 40); For Hyper: The Power
 trigger4 = (parent, stateno = 6003) && (parent, animelem = 6) && (parent, movehit); For Hyper: Skeet Shot
 trigger5 = parent, gethitvar(hittime) > 0;	interrupted by hit
+trigger6 = time >= 600	;If still available after all these conditions, play regardless
 anim = 703
 pos = 0,0
 id = 703

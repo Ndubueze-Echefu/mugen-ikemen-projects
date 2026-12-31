@@ -8,7 +8,6 @@
 type = Helper
 trigger1 = roundstate = 3
 trigger1 = numhelper(8000) = 0
-helpertype = normal
 ID = 8000
 stateno = 8000
 pos = 0,-20
@@ -85,7 +84,8 @@ trigger3 = stateno != 6002
 trigger4 = stateno != 6003
 trigger5 = numhelper(10000) = 0
 trigger6 = gethitvar(hittime) > 0
-;trigger7 = 
+trigger7 = numhelper(8000) = 1
+trigger8 = time >= 600	;If still available after all these conditions, remove regardless
 id = 700
 ignorehitpause = 1
 
@@ -109,6 +109,7 @@ persistent = 0
 [State -2, Stop screaming "OHHHHH!"]
 type = StopSnd
 trigger1 = (animelem = 39)
+trigger2 = movetype = H
 channel = 7
 
 ;---------------------------------------------------------------------------

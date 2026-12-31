@@ -49,7 +49,7 @@ type = HitDef
 trigger1 = Timemod = 6,0
 attr = S, HA
 damage = 40, 5
-animtype = Heavy
+animtype = Hard
 guardflag = MA
 hitflag = MAF
 priority = 3, Hit
@@ -75,7 +75,7 @@ fall.envshake.ampl = -7
 palfx.time = 40
 palfx.add = 0,-200,-200
 palfx.mul = 240,50,0
-palfx.sinadd = -240,50,0
+palfx.sinadd = -240,50,0,0
 palfx.color = 0
 
 [State 6000, Multiple Hit Sounds]
@@ -119,7 +119,6 @@ sprpriority = 2
 [State 6001, Spawn Big Bird]
 type = Helper
 trigger1 = time = 55
-helpertype = normal ;player
 name = "Big Bird"
 ID = 10000
 stateno = 10000
@@ -131,7 +130,6 @@ size.yscale = 2
 [State 6001, Spawn Chuck]
 type = Helper
 trigger1 = time = 65
-helpertype = normal ;player
 name = "Angry Bird"
 ID = 10001
 stateno = 10001
@@ -158,7 +156,7 @@ offset = 0,-180
 postype = back
 attr = S, HA
 damage = 50, 10
-animtype = Heavy
+animtype = Hard
 guardflag = MA
 hitflag = MAF
 priority = 3, Hit
@@ -181,7 +179,7 @@ envshake.ampl = 7
 palfx.time = 40
 palfx.add = 0,256,0
 palfx.mul = 0,256,0
-palfx.sinadd = 0,256,0
+palfx.sinadd = 0,256,0,0
 palfx.color = 0
 
 [State 6001, "Wahoo!" -Blu]
@@ -234,7 +232,7 @@ type = HitDef
 trigger1 = Timemod = 6,0
 attr = S, HA
 damage = 35, 5
-animtype = Heavy
+animtype = Hard
 guardflag = L
 hitflag = MAFD
 priority = 3, Hit
@@ -257,7 +255,7 @@ envshake.ampl = 15
 palfx.time = 40
 palfx.add = 0,256,0
 palfx.mul = 0,256,0
-palfx.sinadd = 0,256,0
+palfx.sinadd = 0,256,0,0
 palfx.color = 0
 
 [State 6001, Multiple Hit Sounds]
@@ -348,7 +346,6 @@ flag = nomusic
 type = PlaySnd
 trigger1 = time = 5
 value = S6002,0
-volume = 0
 channel = 2
 
 [State 6002, Epic Keyboard Solo]
@@ -368,7 +365,7 @@ type = HitDef
 trigger1 = Timemod = 4,0
 attr = S, HA
 damage = 35, 5
-animtype = Heavy
+animtype = Hard
 guardflag = MA
 hitflag = MAF
 priority = 3, Hit
@@ -497,7 +494,7 @@ type = HitDef
 trigger1 = Animelem = 5
 attr = S, HA
 damage = 0, 125
-animtype = Heavy
+animtype = Hard
 guardflag = MA
 hitflag = MAF
 priority = 3, Hit
@@ -610,7 +607,7 @@ flag2 = nomusic
 ignorehitpause = 1
 persistent = 1
 
-[State 20000, Transistion to The Action]
+[State 20000, Transition to The Action]
 type = ChangeState
 trigger1 = (time > 25) && numhelper(20002) = 0
 value = 6011
@@ -622,6 +619,14 @@ type    = S
 movetype = A
 ctrl = 0
 anim = 20001
+
+[State 6011, No bar and music]
+type = AssertSpecial
+trigger1 = 1
+flag = nobardisplay
+flag2 = nomusic
+ignorehitpause = 1
+persistent = 1
 
 [State 6011, Undertale Transform SFX]
 type = PlaySnd
@@ -672,7 +677,7 @@ type = HitDef
 trigger1 = time = 0
 attr = S, NA
 damage = 0, 125
-animtype = Heavy
+animtype = Hard
 guardflag = MA
 hitflag = MAFD
 priority = 3, Hit

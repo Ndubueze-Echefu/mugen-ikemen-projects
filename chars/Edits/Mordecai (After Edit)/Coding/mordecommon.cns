@@ -892,9 +892,14 @@ physics = S
 anim = 150
 
 [State 151, 1]
-type = HitVelSet
+type = VelSet
 trigger1 = Time = 0
-x = 1
+x = GetHitVar(xvel)
+
+;[State 151, 1]
+;type = HitVelSet
+;trigger1 = Time = 0
+;x = 1
 
 [State 151, 2]
 type = VelSet

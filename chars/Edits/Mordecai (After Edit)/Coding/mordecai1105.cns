@@ -522,7 +522,6 @@ value = 0
 [State 191, Spawn in knockoff Bird]
 type = Helper
 trigger1 = time = 0
-helpertype = Normal ;Player
 name = "Bird"
 ID = 194
 stateno = 194
@@ -680,7 +679,7 @@ channel = 9
 type = PlaySnd
 trigger1 = AnimElemTime(7) >= 660
 value = S6002,0
-volume = 0
+volumescale = 0
 persistent = 0
 
 [State 195, Remove artwork]
@@ -850,7 +849,7 @@ trigger1 = animelem = 2
 trigger2 = animelem = 4
 attr = S, NA
 damage = 27, 1
-animtype = Heavy
+animtype = Hard
 guardflag = MA
 hitflag = MAF
 priority = 3, Hit
@@ -1005,7 +1004,7 @@ type = HitDef
 trigger1 = time = 0
 attr = S, NA
 damage = 55, 1
-animtype = Heavy
+animtype = Hard
 guardflag = MA
 hitflag = MAF
 priority = 3, Hit
@@ -1175,7 +1174,7 @@ trigger1 = animelem = 2
 trigger2 = animelem = 4
 attr = S, NA
 damage = 27, 1
-animtype = Heavy
+animtype = Hard
 guardflag = L
 hitflag = MAF
 priority = 3, Hit
@@ -1333,7 +1332,7 @@ type = HitDef
 trigger1 = time = 0
 attr = C, NA
 damage = 55, 1
-animtype = Heavy
+animtype = Hard
 guardflag = L
 hitflag = MAF
 priority = 3, Hit
@@ -1485,7 +1484,7 @@ trigger1 = animelem = 2
 trigger2 = animelem = 4
 attr = A, NA
 damage = 27, 1
-animtype = Heavy
+animtype = Hard
 guardflag = HA
 hitflag = MAF
 priority = 3, Hit
@@ -1727,7 +1726,6 @@ attr = S, NT          ;Attributes: Standing, Normal Throw
 hitflag = M-          ;Affect only ground people who are not being hit
 priority = 1, Miss    ;Throw has low priority, must be miss or dodge type.
 sparkno = -1          ;No spark
-sprpriority = 1       ;Draw in front of p2
 p1facing = ifelse (command = "holdfwd", -1, 1) ;Turn if holding forwards
 p2facing = 1          ;Force p2 to face player
 p1stateno = 810       ;On success, player changes to state 810
@@ -1869,7 +1867,7 @@ type = HitDef
 trigger1 = animelem = 4
 attr = S, SA
 damage = 77, 6
-animtype = Heavy
+animtype = Hard
 guardflag = MA
 hitflag = MAF
 priority = 3, Hit

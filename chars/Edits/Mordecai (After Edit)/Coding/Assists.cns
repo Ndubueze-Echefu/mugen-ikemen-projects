@@ -218,7 +218,7 @@ type = HitDef
 trigger1 = animelem = 6
 attr = S, SA
 damage = 45, 10
-animtype = Heavy
+animtype = Hard
 guardflag = MA
 hitflag = MAF
 priority = 3, Hit
@@ -315,7 +315,7 @@ type = HitDef
 trigger1 = Timemod = 6, 0
 attr = S, SA
 damage = 20, 5
-animtype = Heavy
+animtype = Hard
 guardflag = MA
 hitflag = MAFD
 priority = 3, Hit
@@ -338,7 +338,7 @@ envshake.ampl = 7
 palfx.time = 40
 palfx.add = 0,256,0
 palfx.mul = 0,256,0
-palfx.sinadd = 0,256,0
+palfx.sinadd = 0,256,0,0
 palfx.color = 0
 
 [State 10000, Multiple Hit Sounds]
@@ -410,7 +410,7 @@ type = HitDef
 trigger1 = Timemod = 3, 0
 attr = S, SA
 damage = 35, 10
-animtype = Heavy
+animtype = Hard
 guardflag = MA
 hitflag = MAFD
 priority = 3, Hit
@@ -433,7 +433,7 @@ envshake.ampl = 7
 palfx.time = 40
 palfx.add = 0,256,0
 palfx.mul = 0,256,0
-palfx.sinadd = 0,256,0
+palfx.sinadd = 0,256,0,0
 palfx.color = 0
 
 [State 10001, Multiple Hit Sounds]

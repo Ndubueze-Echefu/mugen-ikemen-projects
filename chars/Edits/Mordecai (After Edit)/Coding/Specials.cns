@@ -13,7 +13,6 @@ anim = 1000
 [State 1000, Spawn Pops in]
 type = Helper
 trigger1 = animelem = 2
-helpertype = normal ;player
 name = "Pops"
 ID = 1001
 stateno = 1001
@@ -45,7 +44,6 @@ anim = 1000
 [State 1002, Spawn in Muscle Man]
 type = Helper
 trigger1 = animelem = 2
-helpertype = normal ;player
 name = "Muscle Man"
 ID = 1001
 stateno = 1003
@@ -79,7 +77,6 @@ anim = 1000
 [State 1005, Spawn Benson]
 type = Helper
 trigger1 = animelem = 2
-helpertype = normal ;player
 name = "Benson"
 ID = 1001
 stateno = 1006
@@ -146,7 +143,7 @@ type = HitDef
 trigger1 = animelem = 4
 attr = S, SA
 damage = 49, 4
-animtype = Heavy
+animtype = Hard
 guardflag = MA
 hitflag = MAF
 priority = 3, Hit
@@ -224,7 +221,7 @@ type = HitDef
 trigger1 = animelem = 4
 attr = S, SA
 damage = 63, 5
-animtype = Heavy
+animtype = Hard
 guardflag = MA
 hitflag = MAF
 priority = 3, Hit
@@ -278,7 +275,7 @@ type = HitDef
 trigger1 = animelem = 2
 attr = S, SA
 damage = 33, 5
-animtype = Heavy
+animtype = Hard
 guardflag = MA
 hitflag = MAF
 priority = 3, Hit
@@ -302,7 +299,7 @@ type = HitDef
 trigger1 = animelem = 4
 attr = S, SA
 damage = 77, 6
-animtype = Heavy
+animtype = Hard
 guardflag = MA
 hitflag = MAF
 priority = 3, Hit
@@ -412,7 +409,7 @@ type = HitDef
 trigger1 = animelem = 3
 attr = S, SA
 damage = 135, 30
-animtype = Heavy
+animtype = Hard
 guardflag = MA
 hitflag = MAF
 priority = 3, Hit
@@ -497,14 +494,14 @@ trigger1 = time >= 12
 trigger1 = timemod = 4,0
 attr = A, SA
 damage = 10, 3
-animtype = Heavy
+animtype = Hard
 guardflag = HA
 hitflag = MAF
 priority = 3, Hit
-pausetime = 8, 8
+pausetime = 2, 2
 sparkno = s7020 + (random % 8)
 sparkxy = -10, 0
-hitsound = s5, 2
+hitsound = s5, 0
 guardsound = s6, 1
 ground.type = High
 ground.slidetime = 5
@@ -574,14 +571,14 @@ trigger1 = time >= 12
 trigger1 = timemod = 4,0
 attr = A, SA
 damage = 10, 3
-animtype = Heavy
+animtype = Hard
 guardflag = MA
 hitflag = MAF
 priority = 3, Hit
-pausetime = 8, 8
+pausetime = 2, 2
 sparkno = s7020 + (random % 8)
 sparkxy = -10, 0
-hitsound = s5, 2
+hitsound = s5, 0
 guardsound = s6, 1
 ground.type = High
 ground.slidetime = 5
@@ -651,7 +648,7 @@ trigger1 = time >= 12
 trigger1 = timemod = 4,0
 attr = A, SA
 damage = 10, 3
-animtype = Heavy
+animtype = Hard
 guardflag = MA
 hitflag = MAF
 priority = 3, Hit
@@ -857,7 +854,7 @@ type = HitDef
 trigger1 = timemod = 4,0
 attr = A, SA
 damage = 10, 3
-animtype = Heavy
+animtype = Hard
 guardflag = MA
 hitflag = MAF
 priority = 3, Hit
@@ -1057,7 +1054,6 @@ attr = S, NT          ;Attributes: Standing, Normal Throw
 hitflag = M-          ;Affect only ground people who are not being hit
 priority = 1, Miss    ;Throw has low priority, must be miss or dodge type.
 sparkno = -1          ;No spark
-sprpriority = 1       ;Draw in front of p2
 p1facing = ifelse (command = "holdfwd", -1, 1) ;Turn if holding forwards
 p2facing = 1          ;Force p2 to face player
 p1stateno = 1041       ;On success, player changes to state 810
